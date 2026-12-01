@@ -1,0 +1,151 @@
+1. ĐẶC TẢ KHUNG VẼ & QUY TẮC BỐ CỤC (DESKTOP 1440PX - THANG XÁM)
+- Khung vẽ & Lưới : Desktop 1440px | Lưới 12 cột | Lề (Margin) 80px | Rãnh (Gutter) 24px
+- Phân chia cột   : Cột trái 4 cột (Tóm tắt hồ sơ) | Cột phải 8 cột (Xác thực + Quyền lợi)
+- Khoảng cách 8pt : Đệm thẻ 24px | Giữa các trường nhập 16px | Giữa các khối lớn 48px
+- Kích thước chuẩn: Chiều cao ô nhập (Input) và nút bấm (Button) = 48px
+- Màu sắc         : Chỉ dùng thang xám. Chữ phụ: #595959 | Viền ô nhập & nút: #757575
+- Hệ thống chữ    : 32px (Tiêu đề màn hình) | 24px Bold (Tiêu đề khối) | 16px (Nội dung) | 12px (Ghi chú)
+- Nhịp mắt        : Bố cục F-Pattern (Tiêu đề màn hình trên cùng trái & Nút gửi chính nổi bật nhất)
+2. WIREFRAME MÀN HÌNH CHÍNH (TRẠNG THÁI 1: CHƯA GỬI)
++--------------------------------------------------------------------------------------------------------+
+
+| [32px] HỒ SƠ HỘI VIÊN                                                                                  |
+
++------------------------------------+-------------------------------------------------------------------+
+
+| CỘT TRÁI (4 CỘT)                   | CỘT PHẢI — KHỐI 1: XÁC THỰC HỒ SƠ HSSV (8 CỘT)                 |
+
+| [24px Bold] Tóm tắt hồ sơ          | [24px Bold] Xác thực thẻ HSSV & Ngày sinh   [Nhãn: (o) Chưa gửi]  |
+
+| +--------------------------------+ | [12px #595959] Trạng thái hiện tại: Chưa gửi hồ sơ. Vui lòng nhập |
+
+| |        [Ảnh đại diện]          | | ngày sinh và tải ảnh thẻ HSSV để kích hoạt ưu đãi.               |
+
+| +--------------------------------+ |                                                                   |
+
+| [16px] Họ tên: Lê Ngô Hoàng Mạnh   | [16px] Ngày sinh (DD/MM/YYYY)                                     |
+
+| [12px #595959] Mã HV: HV2026089    | +---------------------------------------------------------------+ |
+
+| [12px #595959] Đối tượng: HSSV     | | [ 15 / 03 / 2008 ]                                  [Cao 48px] | |
+
+|                                    | +---------------------------------------------------------------+ |
+
+|                                    | [12px #595959] Dùng để tính tuổi xem phim T18 (đủ 18 tuổi từ      |
+
+|                                    | ngày sinh + 18 năm). Kết quả: Đủ điều kiện xem phim T18.         |
+
+|                                    |                                     <-- cách 16px -->              |
+
+|                                    | [16px] Ảnh thẻ HSSV                                               |
+
+|                                    | +---------------------------------------------------------------+ |
+
+|                                    | | [^] Chưa có tệp nào được chọn. Kéo thả hoặc chọn ảnh thẻ HSSV | |
+
+|                                    | |     [12px #595959] Định dạng: JPG, PNG • Tối đa 5MB • Thấy rõ  | |
+
+|                                    | |     ảnh, họ tên, không mất góc thẻ.                            | |
+
+|                                    | +---------------------------------------------------------------+ |
+
+|                                    |                                                                   |
+
+|                                    | [Nút chính — 48px, nổi bật]   [Nút phụ — 48px, viền #757575]    |
+
+|                                    | [ Gửi hồ sơ xác thực ]        [ Xem điều khoản ]                |
+
+|                                    +-------------------------------------------------------------------+
+
+|                                    <-- cách 48px -->
+
+|                                    | CỘT PHẢI — KHỐI 2: QUYỀN LỢI & QUY ĐỊNH (8 CỘT)                 |
+
+|                                    | [24px Bold] Quyền lợi hội viên & Điều kiện áp dụng                |
+
+|                                    | • Giảm 20% vé cơ bản T2–T6 sau xác thực (không giảm cuối tuần & VIP).
+
+|                                    | • Phụ thu ghế VIP 15.000đ không áp dụng giảm; cuối tuần không giảm|
+
+|                                    | • Phim T18 yêu cầu đủ 18 tuổi (ngày xem >= ngày sinh + 18 năm) và|
+
+|                                    |   xuất trình giấy tờ tùy thân hợp lệ tại rạp.                     |
+
++------------------------------------+-------------------------------------------------------------------+
+
+
+
+
+
+3. BA TRẠNG THÁI CÒN LẠI CỦA KHỐI XÁC THỰC (8 CỘT PHẢI)
+[TRẠNG THÁI 2: CHỜ DUYỆT]
++-----------------------------------------------------------------------+
+| [24px Bold] Xác thực thẻ HSSV & Ngày sinh          [Nhãn: (~) Chờ duyệt]
+| [12px #595959] Đã tiếp nhận ảnh thẻ lúc 20/11/2026. Hệ thống đang kiểm tra.
+| • Ngày sinh đã lưu: 15/03/2008 (Đủ điều kiện xem phim T18)
+| • Tệp đã gửi: the-hssv.jpg (2,1 MB)
+|
+| [Nút phụ — 48px] [ Hủy gửi / Cập nhật ảnh ]   [Nút phụ — 48px] [ Xem điều khoản ]
+
++-----------------------------------------------------------------------+
+[TRẠNG THÁI 3: ĐÃ XÁC THỰC]
+
++-----------------------------------------------------------------------+
+
+| [24px Bold] Xác thực thẻ HSSV & Ngày sinh        [Nhãn: (v) Đã xác thực]
+
+| [12px #595959] Hồ sơ HSSV đã được duyệt. Ưu đãi giảm 20% giá vé cơ bản T2–T6 đã mở.
+
+| • Ngày sinh đã xác nhận: 15/03/2008 (Đủ điều kiện xem phim T18)
+
+| • Hiệu lực ưu đãi: Vé cơ bản T2–T6 (không gồm VIP 15.000đ & cuối tuần)
+
+|
+
+| [Nút phụ — 48px] [ Cập nhật thẻ mới ]       [Nút phụ — 48px] [ Xem điều khoản ]
+
++-----------------------------------------------------------------------+
+[TRẠNG THÁI 4: CẦN BỔ SUNG]
+
++-----------------------------------------------------------------------+
+
+| [24px Bold] Xác thực thẻ HSSV & Ngày sinh        [Nhãn: (!) Cần bổ sung]
+
+| [16px] Lý do: Ảnh mất góc hoặc mờ tên.
+
+| [12px #595959] Cách sửa: Chụp đủ góc, rõ ảnh & họ tên (JPG/PNG <5MB) rồi gửi lại.
+
+| +-------------------------------------------------------------------+ |
+
+| | [^] Tải lại ảnh thẻ mới (JPG, PNG • Tối đa 5MB • Rõ ảnh, họ tên) | |
+
+| +-------------------------------------------------------------------+ |
+
+| [Nút chính — 48px] [ Gửi lại hồ sơ ]       [Nút phụ — 48px] [ Xem điều khoản ]
+
++-----------------------------------------------------------------------+
+4. KIỂM BẢN NHÁP AI & PROMPT C.R.A.F.T
+A. Phân tích lỗi bản nháp cũ:
+1) Nhãn quyền lợi cũ: "Sinh viên được giảm 25% giá vé mọi ngày trong tuần."
+   - Sai số liệu: Mức giảm đúng là 20% (không phải 25%). Chỉ áp dụng Thứ Hai - Thứ Sáu (cuối tuần không giảm, phụ thu ghế VIP 15.000đ không giảm).
+   - Vi phạm Heuristic #1 (sai trạng thái/quyền lợi thực tế của hệ thống) & Heuristic #5 (gây hiểu nhầm dẫn tới đặt vé sai điều kiện).
+2) Thông báo từ chối cũ: "Lỗi 403: dữ liệu ảnh không hợp lệ."
+   - Vi phạm Heuristic #9 (Nhận diện, chẩn đoán và khắc phục lỗi): Dùng mã lỗi kỹ thuật "403" khiến khách không biết ảnh sai ở đâu (mất góc, mờ tên hay quá 5MB) và không có hướng dẫn cách sửa.
+B. Prompt C.R.A.F.T viết lại:
+- Context: Bạn là UX writer cho chuỗi rạp chiếu phim trên giao diện web Desktop. Quy tắc nghiệp vụ: ưu đãi HSSV sau xác thực giảm 20% giá vé cơ bản từ Thứ Hai đến Thứ Sáu; cuối tuần không giảm; phụ thu ghế VIP 15.000đ không được giảm. Ảnh thẻ hợp lệ phải là JPG hoặc PNG, dưới 5MB, thấy rõ ảnh và họ tên, không mất góc thẻ. Khi hồ sơ cần bổ sung, phải nêu rõ lý do và cách sửa cụ thể.
+- Role: Chuyên viên UX Writing am hiểu thiết kế biểu mẫu và nguyên tắc Usability Heuristics của Nielsen.
+- Action: Viết lại nhãn quyền lợi và thông báo từ chối xác thực hồ sơ HSSV bằng tiếng Việt rõ ràng, chính xác, không phụ thuộc vào màu sắc.
+- Format: Trả về 2 dòng riêng biệt. Nhãn quyền lợi tối đa 70 ký tự. Thông báo từ chối tối đa 100 ký tự, nêu cả lý do lỗi và cách sửa.
+- Tone: Rõ ràng, lịch sự, hỗ trợ, dễ hiểu, không dùng mã lỗi kỹ thuật.
+C. Kết quả microcopy đã kiểm (đã đưa vào wireframe):
+- Nhãn quyền lợi (67 ký tự): Giảm 20% vé cơ bản T2–T6 sau xác thực (không giảm cuối tuần & VIP).
+- Thông báo từ chối (96 ký tự): Ảnh mất góc hoặc mờ tên. Chụp đủ góc, rõ ảnh & họ tên (JPG/PNG <5MB) rồi gửi lại.
+5. KỊCH BẢN KIỂM TRA NGÀY SINH (MỐC HIỆN TẠI: 20/11/2026)
+- Hội viên A (Ngày sinh 15/03/2008 -> 18 tuổi 8 tháng):
+  -> Đủ điều kiện xem phim T18 (đã đủ 18 tuổi từ 15/03/2026; mang giấy tờ khi vào rạp).
+- Hội viên B (Ngày sinh 02/12/2008 -> 17 tuổi 11 tháng):
+  -> Chưa đủ điều kiện xem phim T18. Bạn sẽ tròn 18 tuổi vào ngày 02/12/2026.
+6. BA GHI CHÚ HEURISTIC TRÊN BẢN VẼ
+- [Heuristic #1 - Hiển thị trạng thái hệ thống]: Đặt nhãn trạng thái kèm ký hiệu ((o) Chưa gửi, (~) Chờ duyệt, (v) Đã xác thực, (!) Cần bổ sung) ở đầu khối xác thực, đồng bộ với nội dung thông báo và nút hành động tương ứng.
+- [Heuristic #5 - Phòng ngừa lỗi]: Hiển thị điều kiện tệp (JPG, PNG • Tối đa 5MB • Rõ ảnh, họ tên, đủ góc) ngay cạnh vùng tải ảnh và giải thích quy tắc tính tuổi T18 ngay dưới ô ngày sinh để ngăn lỗi trước khi gửi.
+- [Heuristic #9 - Nhận diện, chẩn đoán và khắc phục lỗi]: Ở trạng thái Cần bổ sung, thay mã lỗi kỹ thuật bằng lý do cụ thể (mất góc/mờ tên) kèm hướng dẫn chụp lại đúng chuẩn ngay bên trên nút Gửi lại hồ sơ.
